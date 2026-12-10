@@ -37,7 +37,7 @@ Langkah pertama adalah membuka aplikasi XAMPP Control Panel. Selanjutnya menjala
 
 **Hasil Praktikum:**
 
-![XAMPP Control Panel](screenshots/01_xampp.png)
+![XAMPP Control Panel](ss2/1foto.png)
 
 ### 4.2 Membuka Project di Visual Studio Code
 
