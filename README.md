@@ -61,7 +61,7 @@ Alamat phpMyAdmin:
 
 **Hasil Praktikum:**
 
-![Database phpMyAdmin](screenshots/03_database_phpmyadmin.png)
+![Database phpMyAdmin](ss2/31foto.png)
 
 ### 4.4 Menambahkan Kolom pada Tabel Users
 
@@ -79,7 +79,7 @@ Kolom `password_hash` digunakan untuk menyimpan password dalam bentuk hash, seda
 
 **Hasil Praktikum:**
 
-![Struktur Tabel Users](screenshots/04_struktur_tabel_users.png)
+![Struktur Tabel Users](ss2/41foto.png)
 
 ### 4.5 Membuat Class Auth.php
 
@@ -91,7 +91,8 @@ Pada proses registrasi digunakan fungsi `password_hash()`, sedangkan pada proses
 
 **Hasil Praktikum:**
 
-![Kode Auth PHP](screenshots/05_auth_php.png)
+![Kode Auth PHP](ss2/51foto.png)
+![Kode Auth PHP](ss2/52foto.png)
 
 ### 4.6 Membuat Halaman Registrasi
 
@@ -101,7 +102,7 @@ Halaman registrasi digunakan untuk membuat akun baru dengan mengisi nama, email,
 
 **Hasil Praktikum:**
 
-![Halaman Registrasi](screenshots/06_register.png)
+![Halaman Registrasi](ss2/61foto.png)
 
 Setelah mengisi seluruh data, pengguna menekan tombol Daftar. Jika registrasi berhasil, sistem menampilkan pesan bahwa akun berhasil dibuat.
 
@@ -117,7 +118,7 @@ Password tidak disimpan dalam bentuk teks biasa, melainkan dalam bentuk hash.
 
 **Hasil Praktikum:**
 
-![Password Hash](screenshots/08_password_hash.png)
+![Password Hash](ss2/71foto.png)
 
 ### 4.8 Membuat Halaman Login
 
