@@ -130,7 +130,7 @@ Jika data benar, sistem akan membuat session dan mengarahkan pengguna ke dashboa
 
 **Hasil Praktikum:**
 
-![Halaman Login](screenshots/09_login.png)
+![Halaman Login](ss2/81foto.png)
 
 ### 4.9 Membuat Dashboard Pengguna
 
@@ -140,7 +140,7 @@ Dashboard menampilkan informasi pengguna yang sedang login, yaitu nama, email, d
 
 **Hasil Praktikum:**
 
-![Dashboard Pengguna](screenshots/10_dashboard.png)
+![Dashboard Pengguna](ss2/91foto.png)
 
 ### 4.10 Membuat Fitur Logout
 
@@ -152,7 +152,7 @@ Setelah tombol Logout ditekan, pengguna diarahkan kembali ke halaman Login.
 
 **Hasil Praktikum:**
 
-![Hasil Logout](screenshots/11_logout.png)
+![Hasil Logout](ss2/92foto.png)
 
 ### 4.11 Pengujian Akses Dashboard Tanpa Login
 
@@ -166,7 +166,7 @@ Alamat pengujian:
 
 **Hasil Praktikum:**
 
-![Pengujian Dashboard Tanpa Login](screenshots/12_dashboard_tanpa_login.png)
+![Pengujian Dashboard Tanpa Login](ss2/93fotol.png)
 
 ### 4.12 Pengujian CRUD Artikel
 
@@ -176,7 +176,9 @@ Pengujian meliputi menampilkan, menambahkan, mengubah, dan menghapus artikel.
 
 **Hasil Praktikum:**
 
-![Pengujian CRUD Artikel](screenshots/13_crud_artikel.png)
+![Pengujian CRUD Artikel](ss2/941foto.png)
+![Pengujian CRUD Artikel](ss2/942foto.png)
+![Pengujian CRUD Artikel](ss2/943foto.png)
 
 ## 5. Daftar Route Aplikasi
 
