@@ -166,7 +166,7 @@ Alamat pengujian:
 
 **Hasil Praktikum:**
 
-![Pengujian Dashboard Tanpa Login](ss2/93fotol.png)
+![Pengujian Dashboard Tanpa Login](ss2/93foto.png)
 
 ### 4.12 Pengujian CRUD Artikel
 
