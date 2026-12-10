@@ -47,7 +47,9 @@ Folder project yang digunakan adalah `lab10_php_oop` yang berada di dalam folder
 
 **Hasil Praktikum:**
 
-![Project di Visual Studio Code](screenshots/02_project_vscode.png)
+![Project di Visual Studio Code](ss2/2foto.png)
+![Project di Visual Studio Code](ss2/21foto.png)
+
 
 ### 4.3 Membuka Database melalui phpMyAdmin
 
